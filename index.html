@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saylani Student Card</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #f8f4ff 0%, #eef4ff 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            width: 100%;
+            max-width: 400px;
+            padding: 20px;
+            border-radius: 25px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Top right pink corner */
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 90px;
+            height: 90px;
+            background: #ffcce0;
+            border-radius: 0 25px 0 100%;
+            z-index: 0;
+        }
+
+        /* Bottom left blue corner */
+        .card::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 70px;
+            height: 70px;
+            background: #cce6ff;
+            border-radius: 0 100% 0 25px;
+            z-index: 0;
+        }
+
+        .welcome-badge {
+            background: #ffe6ec;
+            color: #e85a8a;
+            padding: 8px 18px;
+            border-radius: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            font-size: 13px;
+            font-weight: 600;
+            margin: 0 auto 20px;
+            width: fit-content;
+            position: relative;
+            z-index: 1;
+        }
+
+        .logo-box {
+            border: 2px solid #4db8e8;
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            margin-bottom: 15px;
+            background: #f8fcff;
+            position: relative;
+            z-index: 1;
+        }
+
+        .logo-box h1 {
+            font-size: 36px;
+            font-weight: 900;
+            color: #222;
+            margin-bottom: 5px;
+            font-family: Georgia, 'Times New Roman', serif;
+        }
+
+        .logo-box p {
+            font-size: 11px;
+            color: #4CAF50;
+            letter-spacing: 2px;
+            font-weight: 700;
+        }
+
+        .student-info {
+            background: #fff0f5;
+            border: 1.5px solid #ffcce0;
+            border-radius: 15px;
+            padding: 15px;
+            display: flex;
+            gap: 12px;
+            margin-bottom: 15px;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .avatar {
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #ff8a9b, #b388ff);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 26px;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        .student-details h2 {
+            font-size: 18px;
+            color: #4a2c5a;
+            margin-bottom: 4px;
+        }
+
+        .student-details p {
+            font-size: 12px;
+            color: #8a7a9a;
+            line-height: 1.4;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-bottom: 15px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .info-box {
+            background: white;
+            border: 1.5px solid #f0f0f0;
+            border-radius: 12px;
+            padding: 15px 10px;
+            text-align: center;
+        }
+
+        .info-box .icon {
+            font-size: 28px;
+            margin-bottom: 6px;
+        }
+
+        .info-box .label {
+            font-size: 10px;
+            color: #9c7ba8;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: 4px;
+            text-transform: uppercase;
+        }
+
+        .info-box .value {
+            font-size: 13px;
+            color: #333;
+            font-weight: 700;
+        }
+
+        .footer-quote {
+            background: #fff9e6;
+            border: 1.5px dashed #ffd966;
+            border-radius: 12px;
+            padding: 12px;
+            text-align: center;
+            font-size: 12px;
+            color: #777;
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer-quote span {
+            color: #ff4d6d;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="welcome-badge">
+            ✨ Welcome to Saylani
+        </div>
+        
+        <div class="logo-box">
+            <h1>Saylani</h1>
+            <p>EDUCATION • SKILLS • SUCCESS</p>
+        </div>
+
+        <div class="student-info">
+            <div class="avatar">N</div>
+            <div class="student-details">
+                <h2>Nimra Hayat</h2>
+                <p>A talented and hardworking student ready to learn, grow and achieve her goals.</p>
+            </div>
+        </div>
+
+        <div class="grid">
+            <div class="info-box">
+                <div class="icon">👩‍🎓</div>
+                <div class="label">STUDENT</div>
+                <div class="value">Nimra Hayat</div>
+            </div>
+            <div class="info-box">
+                <div class="icon">💻</div>
+                <div class="label">COURSE</div>
+                <div class="value">Web Development</div>
+            </div>
+            <div class="info-box">
+                <div class="icon">📍</div>
+                <div class="label">CAMPUS</div>
+                <div class="value">Peshawar</div>
+            </div>
+            <div class="info-box">
+                <div class="icon">⭐</div>
+                <div class="label">STATUS</div>
+                <div class="value">Active Student</div>
+            </div>
+        </div>
+
+        <div class="footer-quote">
+            Keep learning, keep growing, and always believe in yourself <span>♥</span>
+        </div>
+    </div>
+</body>
+</html>
